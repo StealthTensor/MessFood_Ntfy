@@ -1,0 +1,44 @@
+{
+  "Monday": {
+    "Breakfast": "Idly, Sambar, Poori, Aloo Dal Masala, Boiled Egg, Banana",
+    "Lunch": "Chappathi, Mix Veg Usili, Lemon Rasam",
+    "Snacks": "Pav Baji",
+    "Dinner": "Punjabi Paratha, Rajma Makkan Wala, Dosa, Mutton Gravy"
+  },
+  "Tuesday": {
+    "Breakfast": "Vadai, Veg Koshthu, Poha, Masala Omlet",
+    "Lunch": "Sweet, Poori, Gobi-65 / Bhindi Jaipuri",
+    "Snacks": "Boiled Peanut / Black Channa Sundal",
+    "Dinner": "Fried Rice / Noodles, Manchurian Dry / Crispy Vegetable, Spl Fruits"
+  },
+  "Wednesday": {
+    "Breakfast": "Dosa, Banana",
+    "Lunch": "Butter Roti, Aloo Palak, Peas Pulao",
+    "Snacks": "Veg Puff / Sweet Bun",
+    "Dinner": "Chappathi, Steamed Rice, Chicken Masala (Non-Veg) / Panneer Butter Masala"
+  },
+  "Thursday": {
+    "Breakfast": "Chappathi, Aloo Meal Maker Kasa, Veg Samiya Kichadi, Boiled Egg",
+    "Lunch": "Luchi, Kashmiri Dum Aloo, Kadi Pakoda",
+    "Snacks": "Pani Poori (or) Chunda Nasta",
+    "Dinner": "Ghee Pulao / Kaji Pulao (Basmati Rice), Chappathi, Muttar Panneer, Ice Cream"
+  },
+  "Friday": {
+    "Breakfast": "Podi Dosa, Idly Podi, Chapathi, Boiled Egg, Banana",
+    "Lunch": "Dry Jamun / Bread Halwa, Veg Briyani, Curd Rice, Bisibelebath",
+    "Snacks": "Bonda / Vada, Chutney",
+    "Dinner": "Chole Bhature"
+  },
+  "Saturday": {
+    "Breakfast": "Chappathi, Veg Khurma, Idiyapam (Lemon or Masala), Boiled Egg",
+    "Lunch": "Poori, Dal Aloo Masala",
+    "Snacks": "Cake (or) Brownie",
+    "Dinner": "Sweet, Malabar Paratha, Meal Maker Curry, Idly Sambar, Special Fruit"
+  },
+  "Sunday": {
+    "Breakfast": "Chole Poori, Upma, Coconut Chutney",
+    "Lunch": "Chappathi, Chicken (Pepper / Kadai), Panneer Butter Masala (or) Kadai Panneer, Fryums, Butter Milk, Chicken Gravy",
+    "Snacks": "Corn / Baji, Chutney",
+    "Dinner": "Variety Stuffing Paratha, Curd, Steamed Rice, Milk, Ice Cream, Chicken Gravy"
+  }
+}
