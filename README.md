@@ -9,6 +9,8 @@ A Python-based automated notification system that sends daily mess menu updates 
 - **Push Notifications**: Uses `ntfy.sh` for easy, app-free push notifications on Android/iOS/Desktop.
 - **Docker Support**: Includes a Dockerfile for easy containerized deployment.
 
+![Sample Notification](sample.jpg)
+
 ##  Prerequisites
 
 - Python 3.9+
